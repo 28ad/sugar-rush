@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://2bltaxcc4fqc"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sh265"]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"up",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[node name="Game" type="Node2D" unique_id=1448362709]
+
+[node name="Player" type="Area2D" parent="." unique_id=745043818]
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player" unique_id=1691014784]
+sprite_frames = SubResource("SpriteFrames_sh265")
+animation = &"jump"
